@@ -1,1 +1,2 @@
-Welcome to the SkillUpBootstrap wiki!
+Bootstrap Get Started
+Bootstrap Grids
