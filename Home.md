@@ -1,1 +1,1 @@
-Welcome to the SkillUpBootstrap wiki!
+[SkillUp Bootstrap Learning Course](https://github.com/VladKoblay/SkillUpBootstrap/wiki/SkillUp-Bootstrap-Learning-Course)
